@@ -1,0 +1,28 @@
+﻿@model ChocolateGrpcService.ReportResponse
+
+@{
+    ViewData["Title"] = "Statistici ciocolata";
+}
+
+<h1>Statistici pentru @Model.ProductName</h1>
+
+<hr />
+<div>
+    <dl class="row">
+        <dt class="col-sm-3">Product Id:</dt>
+        <dd class="col-sm-9">@Model.ProductId</dd>
+
+        <dt class="col-sm-3">Product name:</dt>
+        <dd class="col-sm-9">@Model.ProductName</dd>
+
+        <dt class="col-sm-3">Total ShippedBoxes:</dt>
+        <dd class="col-sm-9">@Model.TotalBoxes</dd>
+
+        <dt class="col-sm-3">Total amount:</dt>
+        <dd class="col-sm-9">@Model.TotalAmount</dd>
+    </dl>
+</div>
+
+<div>
+    <a asp-controller="Products" asp-action="Index" class="btn btn-secondary">Inapoi la inventar</a>
+</div>

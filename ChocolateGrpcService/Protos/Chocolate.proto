@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option csharp_namespace = "ChocolateGrpcService";
+
+package chocolate;
+
+service SalesReporter {
+  rpc GetStatistics (IdRequest) returns (ReportResponse);
+}
+
+
+
+message IdRequest {
+  int32 id = 1;
+}
+
+message ReportResponse {
+  int32 productId = 1;
+  string productName = 2;
+  int32 totalBoxes = 3;
+  double totalAmount = 4;
+}

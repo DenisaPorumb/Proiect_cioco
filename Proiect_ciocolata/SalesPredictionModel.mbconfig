@@ -1,0 +1,363 @@
+﻿{
+  "Scenario": "Regression",
+  "DataSource": {
+    "Version": 3,
+    "EscapeCharacter": "\"",
+    "ReadMultiLines": false,
+    "KeepDiacritics": false,
+    "KeepPunctuations": false,
+    "AllowQuoting": false,
+    "Type": "TabularFile",
+    "FilePath": "D:\\deni scoala\\Master_BD\\proiect\\Chocolate Sales curat.csv",
+    "Delimiter": ",",
+    "DecimalMarker": ".",
+    "HasHeader": true,
+    "ColumnProperties": [
+      {
+        "ColumnName": "Sales Person",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Country",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Product",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Date",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Amount",
+        "ColumnPurpose": "Label",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Boxes Shipped",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      }
+    ]
+  },
+  "Environment": {
+    "Type": "LocalCPU",
+    "Version": 1
+  },
+  "RunHistory": {
+    "Version": 3,
+    "Type": "Result",
+    "Trials": [
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "LightGbmRegression",
+        "Score": 0.0037679140632631116,
+        "RuntimeInSeconds": 0.091,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "e0": {
+            "OutputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ],
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "Boxes Shipped"
+            ],
+            "InputColumnNames": [
+              "Boxes Shipped"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product",
+              "Boxes Shipped"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e5": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 24,
+            "LearningRate": 0.28693110563922358,
+            "NumberOfTrees": 4,
+            "SubsampleFraction": 0.88884690206843442,
+            "MaximumBinCountPerFeature": 205,
+            "FeatureFraction": 0.9997356241851636,
+            "L1Regularization": 4.2153492018327292E-10,
+            "L2Regularization": 0.12699127483229078,
+            "LabelColumnName": "Amount",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "LightGbmRegression",
+        "Score": 0.0037673755599107349,
+        "RuntimeInSeconds": 0.314,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "e0": {
+            "OutputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ],
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "Boxes Shipped"
+            ],
+            "InputColumnNames": [
+              "Boxes Shipped"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product",
+              "Boxes Shipped"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e5": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 24,
+            "LearningRate": 0.2871490048336286,
+            "NumberOfTrees": 4,
+            "SubsampleFraction": 0.88947617061445694,
+            "MaximumBinCountPerFeature": 206,
+            "FeatureFraction": 0.99963895747272191,
+            "L1Regularization": 4.2141474165797225E-10,
+            "L2Regularization": 0.12680692240189331,
+            "LabelColumnName": "Amount",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "LightGbmRegression",
+        "Score": 0.0037669905370325552,
+        "RuntimeInSeconds": 0.11,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "e0": {
+            "OutputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ],
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "Boxes Shipped"
+            ],
+            "InputColumnNames": [
+              "Boxes Shipped"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product",
+              "Boxes Shipped"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e5": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 24,
+            "LearningRate": 0.28730578866229323,
+            "NumberOfTrees": 4,
+            "SubsampleFraction": 0.88983066210133921,
+            "MaximumBinCountPerFeature": 205,
+            "FeatureFraction": 0.99976158028535311,
+            "L1Regularization": 4.2134677509598149E-10,
+            "L2Regularization": 0.12683899979535943,
+            "LabelColumnName": "Amount",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "LightGbmRegression",
+        "Score": 0.0037668077223850459,
+        "RuntimeInSeconds": 0.089,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "e0": {
+            "OutputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ],
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "Boxes Shipped"
+            ],
+            "InputColumnNames": [
+              "Boxes Shipped"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product",
+              "Boxes Shipped"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e5": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 24,
+            "LearningRate": 0.28737948555147536,
+            "NumberOfTrees": 4,
+            "SubsampleFraction": 0.88991324463670562,
+            "MaximumBinCountPerFeature": 207,
+            "FeatureFraction": 0.99958525843661794,
+            "L1Regularization": 4.2347660483458807E-10,
+            "L2Regularization": 0.1273293435716272,
+            "LabelColumnName": "Amount",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "LightGbmRegression",
+        "Score": 0.0037661673323487353,
+        "RuntimeInSeconds": 0.09,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "e0": {
+            "OutputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ],
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "Boxes Shipped"
+            ],
+            "InputColumnNames": [
+              "Boxes Shipped"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "Sales Person",
+              "Country",
+              "Product",
+              "Boxes Shipped"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e5": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 24,
+            "LearningRate": 0.28763795875229131,
+            "NumberOfTrees": 4,
+            "SubsampleFraction": 0.892371009283588,
+            "MaximumBinCountPerFeature": 208,
+            "FeatureFraction": 0.99999999,
+            "L1Regularization": 4.2638326970881275E-10,
+            "L2Regularization": 0.12827991010403475,
+            "LabelColumnName": "Amount",
+            "FeatureColumnName": "Features"
+          }
+        }
+      }
+    ],
+    "Estimators": {
+      "e0": "OneHotEncoding",
+      "e1": "ReplaceMissingValues",
+      "e2": "Concatenate",
+      "e3": "FastTreeRegression",
+      "e4": "FastForestRegression",
+      "e5": "LightGbmRegression",
+      "e6": "LbfgsPoissonRegressionRegression",
+      "e7": "SdcaRegression"
+    },
+    "Schema": "e0 * e1 * e2 * (e3 + e4 + e5 + e6 + e7)",
+    "MetricName": "RSquared",
+    "ModelFilePath": "D:\\deni scoala\\Master_BD\\proiect\\Proiect_ciocolata\\SalesPredictionModel.mlnet"
+  },
+  "Type": "TrainingConfig",
+  "Version": 5,
+  "TrainingOption": {
+    "Version": 2,
+    "Subsampling": false,
+    "Type": "RegressionTrainingOption",
+    "TrainingTime": 600,
+    "LabelColumn": "Amount",
+    "ValidationOption": {
+      "Version": 0,
+      "Type": "CrossValidationValidationOption",
+      "NumberOfFolds": 5
+    }
+  }
+}
